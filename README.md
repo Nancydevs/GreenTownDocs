@@ -26,7 +26,7 @@ The production contract records reviewed for this documentation identify Robinho
 This repository contains Markdown files only. It intentionally excludes:
 
 - private keys, seed phrases, credentials, and signing material;
-- `.env` files, environment values, tokens, cookies, and secret configuration;
+- local configuration files, environment values, tokens, cookies, and secret configuration;
 - hosting, deployment, infrastructure, or operational architecture;
 - private user data, internal ledgers, and local research artifacts.
 
